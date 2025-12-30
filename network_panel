@@ -1,3 +1,5 @@
+local network_interface = "enp0s31f6"
+
 conky.config = {
 -- **********************************************************************
 -- "CPU Panel (8-core)" theme for Conky by Tony George (teejee2008@gmail.com)
@@ -56,11 +58,11 @@ conky.config = {
 
 };
 
-conky.text = [[
-${color2}Download: ${color0}${alignr}${downspeedf enp6s0} KiB/s
-${downspeedgraph enp6s0}
-${color2}Upload: ${color0}${alignr}${upspeedf enp6s0} KiB/s 
-${upspeedgraph enp6s0} 
-${color2}Local:${color0}${alignr}${addr enp6s0}
+conky.text = string.format([[
+${color2}Download: ${color0}${alignr}${downspeedf %s} KiB/s
+${downspeedgraph %s}
+${color2}Upload: ${color0}${alignr}${upspeedf %s} KiB/s 
+${upspeedgraph %s} 
+${color2}Local:${color0}${alignr}${addr %s}
 ${color2}Public:${color0}${alignr}${execi 3600 wget -q -O /dev/stdout http://checkip.dyndns.org/ | cut -d : -f 2- | cut -d \< -f -1}
-]];
+]], network_interface, network_interface, network_interface, network_interface, network_interface);
