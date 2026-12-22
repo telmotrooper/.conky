@@ -1,7 +1,7 @@
 # My Conky config
 
 ## Setup
-* Install Conky with either `sudo pacman -S conky` (Arch Linux) or `sudo apt-get install conky` (Debian/Ubuntu)
+* Install Conky with either `sudo pacman -S conky` (Arch Linux) or `sudo apt install conky` (Debian/Ubuntu)
 * Copy the files in this repository to `~/.conky` ("README.md" and "screenshot.png" can be safely skipped)
 * Run `~/.conky/run_conky.sh`
 
