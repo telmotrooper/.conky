@@ -1,11 +1,14 @@
 # My Conky config
 
 ## Setup
-* Install Conky with either `sudo pacman -S conky` (Arch Linux) or `sudo apt install conky` (Debian/Ubuntu)
-* Copy the `.conf` files, `run_conky.sh`, and the hidden `.env.example` file to `~/.conky`
+* Install Conky:
+  * Arch Linux: `sudo pacman -S conky`
+  * Debian/Ubuntu: `sudo apt install conky`
+  * Fedora: `sudo dnf install conky`
+* From your home directory, run `git clone https://github.com/telmotrooper/.conky.git`. This creates `~/.conky`.
 * Run `cp -n ~/.conky/.env.example ~/.conky/.env` and edit `~/.conky/.env` to match your system:
   * `CONKY_NETWORK_INTERFACE`: interface for download, upload, and local IP stats (`ip -br a` lists interfaces)
-  * `CONKY_HDD_MOUNT_POINT`: mount point shown in the HDD section (`findmnt` lists mounts)
+  * `CONKY_HDD_MOUNT_POINT`: mount point shown in the HDD section (`findmnt -l --real` lists mounted filesystems)
 * Run `~/.conky/run_conky.sh`
 
 Keep values in double quotes to preserve spaces. The launcher sources `.env` as shell code if it exists, so use only files you trust. `.env.example` is only a template. If you launch without `.env` or run `conky -c` directly, export the variables first.
