@@ -16,5 +16,9 @@ Keep values in double quotes to preserve spaces. The launcher sources `.env` as 
 ## Starting with the computer
 For the widgets to start with your computer you have to add `~/.conky/run_conky.sh` to your startup applications. This process is different between desktop environments, it might be as simple as searching for "startup applications" in your menu and adding it to the list.
 
+## Credits
+
+`network_panel.conf` and `process_panel.conf` are adapted from the **Network Panel** and **Process Panel** widgets by [Tony George (teejee2008)](https://github.com/teejee2008), respectively. Both originals are bundled with the now-deprecated [Conky Manager](https://github.com/teejee2008/conky-manager).
+
 ## Screenshot
 ![](https://raw.githubusercontent.com/telmotrooper/.conky/master/screenshot.png)
