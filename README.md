@@ -11,7 +11,9 @@
   * `CONKY_HDD_MOUNT_POINT`: mount point shown in the HDD section (`findmnt -l --real` lists mounted filesystems)
 * Run `~/.conky/run_conky.sh`
 
-Keep values in double quotes to preserve spaces. The launcher sources `.env` as shell code if it exists, so use only files you trust. `.env.example` is only a template. If you launch without `.env` or run `conky -c` directly, export the variables first.
+Keep values in double quotes to preserve spaces. The launcher sources `.env` as shell code if it exists, so use only files you trust. `.env.example` is only a template. If you run `conky -c` directly, run it from `~/.conky` and export the variables first.
+
+The widgets select the transparency and text opacity settings supported by the installed Conky version.
 
 ## Starting with the computer
 For the widgets to start with your computer you have to add `~/.conky/run_conky.sh` to your startup applications. This process is different between desktop environments, it might be as simple as searching for "startup applications" in your menu and adding it to the list.
