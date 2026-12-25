@@ -3,7 +3,7 @@
 ## Setup
 * Install Conky:
   * Arch Linux: `sudo pacman -S conky`
-  * Debian/Ubuntu: `sudo apt install conky`
+  * Debian, Ubuntu, and Linux Mint: `sudo apt install conky-std`
   * Fedora: `sudo dnf install conky`
 * From your home directory, run `git clone https://github.com/telmotrooper/.conky.git`. This creates `~/.conky`.
 * Run `cp -n ~/.conky/.env.example ~/.conky/.env` and edit `~/.conky/.env` to match your system:
